@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-11-30T03:05:26.303Z",
+  "generatedAt": "2026-12-01T10:20:20.126Z",
   "reading": {
     "source": "BBC Technology",
-    "title": "Pensions and benefits services still down after 'cyber incident'",
-    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-    "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Sat, 28 Nov 2026 16:01:09 GMT",
+    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+    "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+    "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT",
     "keywords": [
-      "pensions",
-      "benefits",
-      "services",
-      "still",
-      "down",
-      "cyber",
-      "incident",
-      "former"
+      "says",
+      "security",
+      "anthropic",
+      "found",
+      "theoretical",
+      "weaknesses",
+      "encryption",
+      "technology"
     ]
   },
   "news": {
-    "source": "The Guardian World",
-    "title": "Spain’s rightwing parties win majority, ending Sánchez era",
-    "summary": "Conservative PP and far-right Vox secure enough seats to form government, paving way for most rightwing administration since Franco Triumph of the right in Spain will send shockwaves across Europe – analysis The far right looks set to enter a Spanish government for the first time since the end of the Franco dictatorship after Pedro Sánchez’s gamble on calling a snap election backfired, delivering a majority to the conservative People’s party and its allies in the far-right Vox party. The socialist prime minister, who had sought to portray Sunday’s election as a momentous choice between progressive forces and reactionary ones , called the vote in October after the PP, Vox and the rightwing Catalan pro-independence Junts party torpedoed the legislation his government had proposed to tackle the country’s housing crisis . Continue reading...",
-    "link": "https://www.theguardian.com/world/2026/nov/29/pedro-sanchezs-future-as-spains-pm-in-the-balance-as-rightwing-parties-on-cusp-of-victory",
-    "pubDate": "Sun, 29 Nov 2026 21:49:11 GMT",
+    "source": "BBC World",
+    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
+    "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Tue, 01 Dec 2026 07:59:30 GMT",
     "keywords": [
-      "rightwing",
-      "government",
-      "party",
-      "spain",
-      "majority",
-      "nchez",
-      "conservative",
-      "far-right"
+      "nvidia",
+      "huang",
+      "faces",
+      "national",
+      "security",
+      "questions",
+      "congress",
+      "over"
     ],
-    "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
