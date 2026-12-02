@@ -1,37 +1,37 @@
 {
-  "generatedAt": "2026-12-01T10:20:20.126Z",
+  "generatedAt": "2026-12-02T17:12:31.243Z",
   "reading": {
     "source": "BBC Technology",
-    "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-    "summary": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Tue, 01 Dec 2026 08:40:34 GMT",
+    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
+    "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Wed, 02 Dec 2026 07:15:18 GMT",
     "keywords": [
-      "says",
-      "security",
-      "anthropic",
-      "found",
-      "theoretical",
-      "weaknesses",
-      "encryption",
-      "technology"
+      "institute",
+      "unsure",
+      "ai-assisted",
+      "mathematician",
+      "claim",
+      "prize",
+      "levent",
+      "cracked"
     ]
   },
   "news": {
     "source": "BBC World",
-    "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-    "summary": "The Nvidia CEO's questioning could become a politically tricky subject for Donald Trump.",
-    "link": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Tue, 01 Dec 2026 07:59:30 GMT",
+    "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+    "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
+    "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Wed, 02 Dec 2026 01:54:24 GMT",
     "keywords": [
-      "nvidia",
-      "huang",
-      "faces",
-      "national",
-      "security",
-      "questions",
-      "congress",
-      "over"
+      "russian",
+      "attack",
+      "scene",
+      "kyiv",
+      "neighbourhood",
+      "deadly",
+      "daytime",
+      "least"
     ],
     "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
