@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-02T17:12:31.243Z",
+  "generatedAt": "2026-12-03T21:18:03.933Z",
   "reading": {
     "source": "BBC Technology",
-    "title": "Institute unsure AI-assisted mathematician can claim $1m prize",
-    "summary": "Levent Alpöge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Wed, 02 Dec 2026 07:15:18 GMT",
+    "title": "Tech companies issue urgent call for advanced security over AI threat",
+    "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Thu, 03 Dec 2026 14:55:41 GMT",
     "keywords": [
-      "institute",
-      "unsure",
-      "ai-assisted",
-      "mathematician",
-      "claim",
-      "prize",
-      "levent",
-      "cracked"
+      "tech",
+      "security",
+      "companies",
+      "issue",
+      "urgent",
+      "call",
+      "advanced",
+      "over"
     ]
   },
   "news": {
-    "source": "BBC World",
-    "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-    "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
-    "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Wed, 02 Dec 2026 01:54:24 GMT",
+    "source": "The Guardian World",
+    "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
+    "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian Amazon and are now present in more than half of the rainforest region’s municipalities, a study has revealed. The report by the Brazilian Forum on Public Safety (FBSP) found that crime groups had advanced into 423 of the Amazon’s 773 municipalities, up from 178 in 2023. Continue reading...",
+    "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
+    "pubDate": "Thu, 03 Dec 2026 17:27:47 GMT",
     "keywords": [
-      "russian",
-      "attack",
-      "scene",
-      "kyiv",
-      "neighbourhood",
-      "deadly",
-      "daytime",
-      "least"
+      "amazon",
+      "brazilian",
+      "municipalities",
+      "drug",
+      "groups",
+      "strengthening",
+      "report",
+      "factions"
     ],
-    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
