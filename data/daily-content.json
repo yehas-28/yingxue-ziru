@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-07T02:57:58.145Z",
+  "generatedAt": "2026-12-08T07:22:55.977Z",
   "reading": {
     "source": "BBC Technology",
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Fri, 04 Dec 2026 21:14:42 GMT",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 05 Dec 2026 20:56:26 GMT",
     "keywords": [
-      "shares",
-      "markets",
-      "nvidia",
-      "tumble",
-      "slide",
-      "ongoing",
-      "concerns",
-      "several"
+      "security",
+      "openai",
+      "anthropic",
+      "discovery",
+      "prompted",
+      "encryption",
+      "warning",
+      "firms"
     ]
   },
   "news": {
-    "source": "BBC World",
-    "title": "Hamas military chief killed in overnight Gaza strike",
-    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Sun, 06 Dec 2026 12:17:02 GMT",
+    "source": "The Guardian World",
+    "title": "Vietnam unveils plans for an 86-storey Trump Tower in Hanoi, making it the city’s tallest skyscraper",
+    "summary": "At 360 metres, the 86-storey skyscraper was announced as the country attempts to secure a new trade deal with the US to avoid latest round of tariffs Vietnam’s government has unveiled plans for the construction of an 86-storey Trump Tower in Hanoi which would dominate the capital’s skyline as its tallest skyscraper and cost more than $900m. The Hanoi finance department documents seen by the AFP news agency outline the project branded with the name of President Donald Trump standing “approximately 360 metres” in the city’s downtown Xuan Dinh ward, with investment capital of 23,866bn dong ($919m). Continue reading...",
+    "link": "https://www.theguardian.com/world/2026/dec/08/vietnam-unveils-plans-for-an-86-storey-trump-tower-in-hanoi-making-it-the-citys-tallest-skyscraper",
+    "pubDate": "Tue, 08 Dec 2026 01:19:54 GMT",
     "keywords": [
-      "hamas",
-      "military",
-      "killed",
-      "chief",
-      "overnight",
-      "gaza",
-      "strike",
-      "says"
+      "storey",
+      "trump",
+      "hanoi",
+      "skyscraper",
+      "vietnam",
+      "plans",
+      "tower",
+      "city"
     ],
-    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
