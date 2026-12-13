@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-12T11:40:21.819Z",
+  "generatedAt": "2026-12-13T09:24:36.134Z",
   "reading": {
     "source": "BBC Technology",
-    "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-    "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-    "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Thu, 10 Dec 2026 11:25:53 GMT",
+    "title": "Tech Life",
+    "summary": "AI is helping to provide essential government services to the people of Ukraine.",
+    "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Tue, 08 Dec 2026 21:00:00 GMT",
     "keywords": [
-      "passengers",
-      "airport",
-      "data",
-      "million",
-      "stolen",
-      "singapore",
-      "changi",
-      "hack"
+      "tech",
+      "life",
+      "helping",
+      "provide",
+      "essential",
+      "government",
+      "services",
+      "people"
     ]
   },
   "news": {
-    "source": "The Guardian World",
-    "title": "Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks",
-    "summary": "Fresh reports of data breaches come shortly after Ryanair said customer data had been compromised A spate of data breaches have hit companies including Wizz Air, Jet2, Premier Inn and Gumtree, which have been the latest to report cyber-attacks. The development comes hours after Ryanair said private customer data had been compromised on a third-party platform, while there have been a string of similar breaches in the UK and across the world. Experts have warned that AI is making these attacks more numerous. Continue reading...",
-    "link": "https://www.theguardian.com/technology/2026/dec/12/premier-inn-gumtree-jet2-cyber-attacks",
-    "pubDate": "Sat, 12 Dec 2026 11:22:22 GMT",
+    "source": "BBC World",
+    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+    "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 12 Dec 2026 07:42:08 GMT",
     "keywords": [
-      "data",
-      "breaches",
-      "premier",
-      "gumtree",
-      "companies",
-      "latest",
-      "cyber-attacks",
-      "ryanair"
+      "gotye",
+      "sues",
+      "doechii",
+      "over",
+      "sample",
+      "somebody",
+      "used",
+      "know"
     ],
-    "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
