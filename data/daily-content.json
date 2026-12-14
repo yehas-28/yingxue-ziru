@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-13T09:24:36.134Z",
+  "generatedAt": "2026-12-14T09:48:23.904Z",
   "reading": {
     "source": "BBC Technology",
     "title": "Tech Life",
-    "summary": "AI is helping to provide essential government services to the people of Ukraine.",
-    "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Tue, 08 Dec 2026 21:00:00 GMT",
+    "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
+    "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Tue, 01 Dec 2026 20:30:00 GMT",
     "keywords": [
       "tech",
       "life",
-      "helping",
-      "provide",
-      "essential",
-      "government",
-      "services",
-      "people"
+      "nvidia",
+      "story",
+      "impact",
+      "women",
+      "plus",
+      "reddit"
     ]
   },
   "news": {
-    "source": "BBC World",
-    "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-    "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Sat, 12 Dec 2026 07:42:08 GMT",
+    "source": "NPR World",
+    "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+    "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+    "pubDate": "Sun, 13 Dec 2026 07:45:12 -0500",
     "keywords": [
-      "gotye",
-      "sues",
-      "doechii",
-      "over",
-      "sample",
-      "somebody",
-      "used",
-      "know"
+      "named",
+      "world",
+      "oldest",
+      "person",
+      "year-old",
+      "pennsylvania",
+      "woman",
+      "naomi"
     ],
-    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 NPR World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
