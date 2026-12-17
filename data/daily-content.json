@@ -1,37 +1,36 @@
 {
-  "generatedAt": "2026-12-16T09:40:56.639Z",
+  "generatedAt": "2026-12-17T02:00:14.545Z",
   "reading": {
     "source": "BBC Technology",
-    "title": "Tech Life",
-    "summary": "Experts from around the world plot the progress of AI development every five years.",
-    "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyx?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Tue, 24 Nov 2026 21:00:00 GMT",
+    "title": "Tech Now",
+    "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 12 Dec 2026 01:00:00 GMT",
     "keywords": [
       "tech",
-      "life",
-      "experts",
-      "around",
-      "world",
-      "plot",
-      "progress",
-      "development"
+      "adrienne",
+      "murray",
+      "finland",
+      "helping",
+      "reindeer",
+      "herders"
     ]
   },
   "news": {
     "source": "The Guardian World",
-    "title": "Travelodge branded ‘uncharitable’ after axing bookings for rough sleepers in UK",
-    "summary": "Exclusive: Hotel chain will not accept future reservations for people in ‘long-term, street-based homelessness’ Travelodge has been accused of “uncharitable” behaviour after announcing it will no longer allow bookings for rough sleepers , two weeks before the prime minister’s Christmas deadline to offer everyone a route off the streets. The budget hotel brand said it would not accept future bookings for people experiencing “long-term, street-based homelessness”, although it will honour bookings for rough sleepers currently being housed in its hotels. Continue reading...",
-    "link": "https://www.theguardian.com/society/2026/dec/16/travelodge-axes-bookings-rough-sleepers-uk",
-    "pubDate": "Wed, 16 Dec 2026 07:00:32 GMT",
+    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
+    "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year. The number of employed Australians climbed by 17,900 people in the month, following two consecutive declines and amid a series of high-profile layoffs by major Australian companies. Continue reading...",
+    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
+    "pubDate": "Thu, 17 Dec 2026 00:36:27 GMT",
     "keywords": [
-      "bookings",
-      "rough",
-      "sleepers",
-      "travelodge",
-      "uncharitable",
-      "hotel",
-      "accept",
-      "future"
+      "unemployment",
+      "rate",
+      "reversing",
+      "recent",
+      "losses",
+      "australian",
+      "hope",
+      "labour"
     ],
     "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
