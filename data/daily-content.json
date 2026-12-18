@@ -1,36 +1,37 @@
 {
-  "generatedAt": "2026-12-17T02:00:14.545Z",
+  "generatedAt": "2026-12-18T01:11:25.143Z",
   "reading": {
     "source": "BBC Technology",
     "title": "Tech Now",
-    "summary": "Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Sat, 12 Dec 2026 01:00:00 GMT",
+    "summary": "The high-altitude balloons being deployed to power more accurate weather forecasts.",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035ckw?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 05 Dec 2026 01:00:17 GMT",
     "keywords": [
       "tech",
-      "adrienne",
-      "murray",
-      "finland",
-      "helping",
-      "reindeer",
-      "herders"
+      "high-altitude",
+      "balloons",
+      "being",
+      "deployed",
+      "power",
+      "accurate",
+      "weather"
     ]
   },
   "news": {
     "source": "The Guardian World",
-    "title": "Australia’s unemployment rate drops to 4.8%, reversing recent run of job losses",
-    "summary": "Australian Bureau of Statistics figures offer hope labour market has stabilised heading into the new year The unemployment rate has dropped to 4.8% in November, from 4.9%, reversing a recent run of job losses and offering some hope that the labour market has stabilised heading into the new year. The number of employed Australians climbed by 17,900 people in the month, following two consecutive declines and amid a series of high-profile layoffs by major Australian companies. Continue reading...",
-    "link": "https://www.theguardian.com/business/2026/dec/17/australia-unemployment-rate-figures-december-economy-jobs-interest-rates-cost-of-living",
-    "pubDate": "Thu, 17 Dec 2026 00:36:27 GMT",
+    "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+    "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware and household items, later fashion, furniture and almost everything else in between. It has traditionally celebrated Christmas with its historic facade decked with colourful lights and animated window displays drawing crowds of enchanted children. Continue reading...",
+    "link": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+    "pubDate": "Thu, 17 Dec 2026 15:49:29 GMT",
     "keywords": [
-      "unemployment",
-      "rate",
-      "reversing",
-      "recent",
-      "losses",
-      "australian",
-      "hope",
-      "labour"
+      "store",
+      "historic",
+      "paris",
+      "lost",
+      "emporium",
+      "facing",
+      "collapse",
+      "decision"
     ],
     "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
