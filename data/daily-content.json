@@ -1,39 +1,38 @@
 {
-  "generatedAt": "2026-12-31T02:06:25.016Z",
+  "generatedAt": "2027-01-01T02:21:44.171Z",
   "reading": {
     "source": "BBC Technology",
     "title": "Tech Now",
-    "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Sat, 19 Dec 2026 01:00:00 GMT",
+    "summary": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
+    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Sat, 12 Dec 2026 01:00:00 GMT",
     "keywords": [
       "tech",
-      "laura",
-      "cress",
-      "explores",
-      "grand",
-      "theft",
-      "auto",
-      "became"
+      "adrienne",
+      "murray",
+      "finland",
+      "helping",
+      "reindeer",
+      "herders"
     ]
   },
   "news": {
-    "source": "The Guardian World",
-    "title": "Hogmanay set for snow as Met Office issues yellow weather warning across Scotland",
-    "summary": "Snowfall in England and Wales is predicted to be ‘patchy’, but flurries have already begun to land in Edinburgh It may not have been a white Christmas, with high temperatures making it one of the balmiest on record , but the arrival of nippier weather means Hogmanay revellers in Scotland could see snow on New Year’s Eve. The Met Office has issued a yellow weather warning for snow and ice on 31 December across much of Scotland, including Edinburgh and Glasgow, as well as in some parts of Wales and England. Continue reading...",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/30/hogmanay-revellers-scotland-snow-new-years-eve",
-    "pubDate": "Wed, 30 Dec 2026 19:05:55 GMT",
+    "source": "BBC World",
+    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "pubDate": "Wed, 30 Dec 2026 06:10:02 GMT",
     "keywords": [
-      "snow",
-      "weather",
-      "scotland",
-      "hogmanay",
-      "office",
-      "yellow",
-      "warning",
-      "across"
+      "cuba",
+      "should",
+      "democracy",
+      "costs",
+      "fidel",
+      "castro",
+      "exiled",
+      "daughter"
     ],
-    "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
