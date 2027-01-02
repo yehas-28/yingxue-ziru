@@ -1,38 +1,39 @@
 {
-  "generatedAt": "2027-01-01T02:21:44.171Z",
+  "generatedAt": "2027-01-02T02:22:43.885Z",
   "reading": {
-    "source": "BBC Technology",
-    "title": "Tech Now",
-    "summary": "Tech Now. Adrienne Murray is in Finland to see how tech is helping reindeer herders.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035nh5?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Sat, 12 Dec 2026 01:00:00 GMT",
+    "source": "NASA News",
+    "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+    "summary": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts […]",
+    "link": "https://www.nasa.gov/news-release/nasa/",
+    "pubDate": "Fri, 01 Jan 2027 03:02:03 +0000",
     "keywords": [
-      "tech",
-      "adrienne",
-      "murray",
-      "finland",
-      "helping",
-      "reindeer",
-      "herders"
+      "space",
+      "nasa",
+      "president",
+      "trump",
+      "bipartisan",
+      "authorization",
+      "american",
+      "applauds"
     ]
   },
   "news": {
-    "source": "BBC World",
-    "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
-    "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
-    "link": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
-    "pubDate": "Wed, 30 Dec 2026 06:10:02 GMT",
+    "source": "The Guardian World",
+    "title": "How £72m from crypto billionaires is transforming Reform UK’s gameplan",
+    "summary": "Hiring spree focused on professionalising infrastructure and creating media operation as it bids to make comeback Reform rapidly increases online advertising and goes on hiring spree after £72m donation If 2026 was Nigel Farage’s political annus horribilis, at least he ended it on a personal high – by getting married for the third time. But he badly needs his party to make a political comeback in 2027. The last six months were particularly grim for Reform UK, which was polling eight points ahead of Labour as recently as June. Then came Labour’s recovery under Andy Burnham, Restore Britain’s emergence as a hard-right rival and signs of life in the Conservative party. Continue reading...",
+    "link": "https://www.theguardian.com/politics/2027/jan/01/how-72m-from-crypto-billionaires-is-transforming-reforms-gameplan",
+    "pubDate": "Fri, 01 Jan 2027 17:05:16 GMT",
     "keywords": [
-      "cuba",
-      "should",
-      "democracy",
-      "costs",
-      "fidel",
-      "castro",
-      "exiled",
-      "daughter"
+      "reform",
+      "hiring",
+      "spree",
+      "make",
+      "comeback",
+      "political",
+      "party",
+      "labour"
     ],
-    "subtitleZh": "这条新闻来自 BBC World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
+    "subtitleZh": "这条新闻来自 The Guardian World。建议先听英文标题和摘要，再结合关键词复述主要信息。"
   },
   "sources": {
     "reading": [
